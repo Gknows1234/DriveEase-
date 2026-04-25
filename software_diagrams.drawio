@@ -1,0 +1,441 @@
+<?xml version="1.0" ?>
+<mxfile host="app.diagrams.net" version="21.6.8" type="device">
+  <diagram id="d1" name="1. DFD">
+    <mxGraphModel dx="1000" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0_d1"/>
+        <mxCell id="1_d1" parent="0_d1"/>
+        <mxCell id="d1-u" value="Customer" style="ellipse" vertex="1" parent="1_d1">
+          <mxGeometry x="50" y="150" width="90" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="d1-a" value="Admin" style="ellipse" vertex="1" parent="1_d1">
+          <mxGeometry x="50" y="350" width="90" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="d1-p1" value="1.0 Auth" style="rounded=1" vertex="1" parent="1_d1">
+          <mxGeometry x="250" y="50" width="120" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="d1-p2" value="2.0 Search" style="rounded=1" vertex="1" parent="1_d1">
+          <mxGeometry x="250" y="150" width="120" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="d1-p3" value="3.0 Booking" style="rounded=1" vertex="1" parent="1_d1">
+          <mxGeometry x="250" y="250" width="120" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="d1-p4" value="4.0 Payment" style="rounded=1" vertex="1" parent="1_d1">
+          <mxGeometry x="250" y="350" width="120" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="d1-db1" value="User DB" style="shape=cylinder3" vertex="1" parent="1_d1">
+          <mxGeometry x="550" y="50" width="80" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="d1-db2" value="Vehicle DB" style="shape=cylinder3" vertex="1" parent="1_d1">
+          <mxGeometry x="550" y="150" width="80" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="d1-db3" value="Booking DB" style="shape=cylinder3" vertex="1" parent="1_d1">
+          <mxGeometry x="550" y="250" width="80" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="d1-e1" value="Credentials" style="endArrow=classic;html=1;" edge="1" parent="1_d1" source="d1-u" target="d1-p1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d1-e2" value="" style="endArrow=classic;html=1;" edge="1" parent="1_d1" source="d1-p1" target="d1-db1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d1-e3" value="Query" style="endArrow=classic;html=1;" edge="1" parent="1_d1" source="d1-u" target="d1-p2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d1-e4" value="" style="endArrow=classic;html=1;" edge="1" parent="1_d1" source="d1-p2" target="d1-db2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d1-e5" value="Data" style="endArrow=classic;html=1;" edge="1" parent="1_d1" source="d1-u" target="d1-p3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d1-e6" value="" style="endArrow=classic;html=1;" edge="1" parent="1_d1" source="d1-p3" target="d1-db3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d1-e7" value="Invoice" style="endArrow=classic;html=1;" edge="1" parent="1_d1" source="d1-p3" target="d1-p4">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d1-e8" value="Reports" style="endArrow=classic;html=1;" edge="1" parent="1_d1" source="d1-a" target="d1-p3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="d2" name="2. Use Case">
+    <mxGraphModel dx="1000" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0_d2"/>
+        <mxCell id="1_d2" parent="0_d2"/>
+        <mxCell id="d2-c" value="Customer" style="shape=umlActor" vertex="1" parent="1_d2">
+          <mxGeometry x="50" y="100" width="30" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="d2-s" value="Staff" style="shape=umlActor" vertex="1" parent="1_d2">
+          <mxGeometry x="50" y="250" width="30" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="d2-a" value="Admin" style="shape=umlActor" vertex="1" parent="1_d2">
+          <mxGeometry x="50" y="400" width="30" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="d2-syst" value="Vehicle Rental System" style="shape=rect;verticalAlign=top" vertex="1" parent="1_d2">
+          <mxGeometry x="200" y="50" width="250" height="450" as="geometry"/>
+        </mxCell>
+        <mxCell id="d2-u1" value="Browse" style="ellipse" vertex="1" parent="1_d2">
+          <mxGeometry x="250" y="90" width="150" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="d2-u2" value="Book" style="ellipse" vertex="1" parent="1_d2">
+          <mxGeometry x="250" y="160" width="150" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="d2-u3" value="Cancel" style="ellipse" vertex="1" parent="1_d2">
+          <mxGeometry x="250" y="230" width="150" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="d2-u4" value="Returns" style="ellipse" vertex="1" parent="1_d2">
+          <mxGeometry x="250" y="300" width="150" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="d2-u5" value="Manage Fleet" style="ellipse" vertex="1" parent="1_d2">
+          <mxGeometry x="250" y="370" width="150" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="d2-u6" value="Manage Users" style="ellipse" vertex="1" parent="1_d2">
+          <mxGeometry x="250" y="440" width="150" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="d2-e1" value="" style="endArrow=classic;html=1;" edge="1" parent="1_d2" source="d2-c" target="d2-u1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d2-e2" value="" style="endArrow=classic;html=1;" edge="1" parent="1_d2" source="d2-c" target="d2-u2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d2-e3" value="" style="endArrow=classic;html=1;" edge="1" parent="1_d2" source="d2-c" target="d2-u3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d2-e4" value="" style="endArrow=classic;html=1;" edge="1" parent="1_d2" source="d2-s" target="d2-u4">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d2-e5" value="" style="endArrow=classic;html=1;" edge="1" parent="1_d2" source="d2-s" target="d2-u5">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d2-e6" value="" style="endArrow=classic;html=1;" edge="1" parent="1_d2" source="d2-a" target="d2-u5">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d2-e7" value="" style="endArrow=classic;html=1;" edge="1" parent="1_d2" source="d2-a" target="d2-u6">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="d3" name="3. Class">
+    <mxGraphModel dx="1000" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0_d3"/>
+        <mxCell id="1_d3" parent="0_d3"/>
+        <mxCell id="d3-u" value="User
++name
++email
++role
++loyaltyPoints" style="shape=rect;align=left;verticalAlign=top" vertex="1" parent="1_d3">
+          <mxGeometry x="100" y="100" width="180" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="d3-v" value="Vehicle
++make
++model
++pricePerDay
++status" style="shape=rect;align=left;verticalAlign=top" vertex="1" parent="1_d3">
+          <mxGeometry x="100" y="300" width="180" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="d3-b" value="Booking
++customerId
++vehicleId
++startDate
++endDate
++totalPrice" style="shape=rect;align=left;verticalAlign=top" vertex="1" parent="1_d3">
+          <mxGeometry x="450" y="100" width="180" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="d3-br" value="Branch
++name
++location" style="shape=rect;align=left;verticalAlign=top" vertex="1" parent="1_d3">
+          <mxGeometry x="450" y="300" width="180" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="d3-e1" value="1 : * makes" style="endArrow=classic;html=1;endFill=1;" edge="1" parent="1_d3" source="d3-u" target="d3-b">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d3-e2" value="1 : * reserved_in" style="endArrow=classic;html=1;endFill=1;" edge="1" parent="1_d3" source="d3-v" target="d3-b">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d3-e3" value="1 : * owns" style="endArrow=classic;html=1;endFill=1;" edge="1" parent="1_d3" source="d3-br" target="d3-v">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="d4" name="4. Object">
+    <mxGraphModel dx="1000" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0_d4"/>
+        <mxCell id="1_d4" parent="0_d4"/>
+        <mxCell id="d4-u" value="&lt;u&gt;johnDoe : User&lt;/u&gt;
+role='customer'" style="shape=rect;html=1" vertex="1" parent="1_d4">
+          <mxGeometry x="100" y="100" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="d4-b" value="&lt;u&gt;bookingX : Booking&lt;/u&gt;
+status='confirmed'" style="shape=rect;html=1" vertex="1" parent="1_d4">
+          <mxGeometry x="400" y="100" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="d4-v" value="&lt;u&gt;tesla3 : Vehicle&lt;/u&gt;
+model='Model 3'" style="shape=rect;html=1" vertex="1" parent="1_d4">
+          <mxGeometry x="400" y="250" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="d4-e1" value="" style="endArrow=none;" edge="1" parent="1_d4" source="d4-u" target="d4-b">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d4-e2" value="" style="endArrow=none;" edge="1" parent="1_d4" source="d4-v" target="d4-b">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="d5" name="5. Package">
+    <mxGraphModel dx="1000" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0_d5"/>
+        <mxCell id="1_d5" parent="0_d5"/>
+        <mxCell id="d5-c" value="Client" style="shape=folder;align=left;verticalAlign=top;spacingTop=10" vertex="1" parent="1_d5">
+          <mxGeometry x="50" y="100" width="220" height="150" as="geometry"/>
+        </mxCell>
+        <mxCell id="d5-s" value="Server" style="shape=folder;align=left;verticalAlign=top;spacingTop=10" vertex="1" parent="1_d5">
+          <mxGeometry x="350" y="100" width="220" height="250" as="geometry"/>
+        </mxCell>
+        <mxCell id="d5-c1" value="UI Components" style="shape=rect" vertex="1" parent="1_d5">
+          <mxGeometry x="80" y="150" width="160" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="d5-s1" value="Controllers" style="shape=rect" vertex="1" parent="1_d5">
+          <mxGeometry x="380" y="150" width="160" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="d5-s2" value="Models" style="shape=rect" vertex="1" parent="1_d5">
+          <mxGeometry x="380" y="220" width="160" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="d5-s3" value="Routes" style="shape=rect" vertex="1" parent="1_d5">
+          <mxGeometry x="380" y="290" width="160" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="d5-db" value="Database" style="shape=folder;align=left;verticalAlign=top;spacingTop=10" vertex="1" parent="1_d5">
+          <mxGeometry x="650" y="100" width="150" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="d5-e1" value="calls" style="edgeStyle=orthogonalEdgeStyle;dashed=1;endArrow=open;" edge="1" parent="1_d5" source="d5-c" target="d5-s">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d5-e2" value="connects" style="edgeStyle=orthogonalEdgeStyle;dashed=1;endArrow=open;" edge="1" parent="1_d5" source="d5-s" target="d5-db">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="d6" name="6. Sequence">
+    <mxGraphModel dx="1000" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0_d6"/>
+        <mxCell id="1_d6" parent="0_d6"/>
+        <mxCell id="d6-u" value="Customer" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;outlineConnect=0;" vertex="1" parent="1_d6">
+          <mxGeometry x="100" y="50" width="100" height="300" as="geometry"/>
+        </mxCell>
+        <mxCell id="d6-c" value="Controller" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;outlineConnect=0;" vertex="1" parent="1_d6">
+          <mxGeometry x="300" y="50" width="100" height="300" as="geometry"/>
+        </mxCell>
+        <mxCell id="d6-m" value="Model" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;outlineConnect=0;" vertex="1" parent="1_d6">
+          <mxGeometry x="500" y="50" width="100" height="300" as="geometry"/>
+        </mxCell>
+        <mxCell id="d6-e1" value="POST /bookings" style="html=1;" edge="1" parent="1_d6" source="d6-u" target="d6-c">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d6-e2" value="findById" style="html=1;" edge="1" parent="1_d6" source="d6-c" target="d6-m">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d6-e3" value="Return Data" style="html=1;dashed=1;" edge="1" parent="1_d6" source="d6-m" target="d6-c">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d6-e4" value="201 Created" style="html=1;dashed=1;" edge="1" parent="1_d6" source="d6-c" target="d6-u">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="d7" name="7. Collab">
+    <mxGraphModel dx="1000" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0_d7"/>
+        <mxCell id="1_d7" parent="0_d7"/>
+        <mxCell id="d7-1" value=":Admin" style="shape=rect" vertex="1" parent="1_d7">
+          <mxGeometry x="100" y="200" width="120" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="d7-2" value=":Controller" style="shape=rect" vertex="1" parent="1_d7">
+          <mxGeometry x="350" y="200" width="120" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="d7-3" value=":Model" style="shape=rect" vertex="1" parent="1_d7">
+          <mxGeometry x="600" y="200" width="120" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="d7-e1" value="1: request()  -&gt;" style="endArrow=none;" edge="1" parent="1_d7" source="d7-1" target="d7-2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d7-e2" value="2: fetch()    -&gt;" style="endArrow=none;" edge="1" parent="1_d7" source="d7-2" target="d7-3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="d8" name="8. State">
+    <mxGraphModel dx="1000" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0_d8"/>
+        <mxCell id="1_d8" parent="0_d8"/>
+        <mxCell id="d8-init" value="" style="shape=ellipse;fillColor=#000000" vertex="1" parent="1_d8">
+          <mxGeometry x="100" y="100" width="30" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="d8-a" value="Available" style="shape=rect;rounded=1" vertex="1" parent="1_d8">
+          <mxGeometry x="250" y="85" width="120" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="d8-r" value="Rented" style="shape=rect;rounded=1" vertex="1" parent="1_d8">
+          <mxGeometry x="550" y="85" width="120" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="d8-m" value="Maintenance" style="shape=rect;rounded=1" vertex="1" parent="1_d8">
+          <mxGeometry x="400" y="250" width="120" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="d8-e1" value="" style="endArrow=classic;" edge="1" parent="1_d8" source="d8-init" target="d8-a">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d8-e2" value="booked" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;entryX=0;entryY=0.5" edge="1" parent="1_d8" source="d8-a" target="d8-r">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d8-e3" value="returned" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;entryX=1;entryY=0.2" edge="1" parent="1_d8" source="d8-r" target="d8-a">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d8-e4" value="damage" style="endArrow=classic;" edge="1" parent="1_d8" source="d8-r" target="d8-m">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d8-e5" value="fixed" style="endArrow=classic;" edge="1" parent="1_d8" source="d8-m" target="d8-a">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="d9" name="9. Activity">
+    <mxGraphModel dx="1000" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0_d9"/>
+        <mxCell id="1_d9" parent="0_d9"/>
+        <mxCell id="d9-start" value="" style="shape=ellipse;fillColor=#000000" vertex="1" parent="1_d9">
+          <mxGeometry x="200" y="50" width="30" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="d9-1" value="Search" style="shape=rect;rounded=1" vertex="1" parent="1_d9">
+          <mxGeometry x="165" y="130" width="100" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="d9-2" value="Select" style="shape=rect;rounded=1" vertex="1" parent="1_d9">
+          <mxGeometry x="165" y="210" width="100" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="d9-dec" value="Avail?" style="shape=rhombus" vertex="1" parent="1_d9">
+          <mxGeometry x="180" y="290" width="70" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="d9-3" value="Pay" style="shape=rect;rounded=1" vertex="1" parent="1_d9">
+          <mxGeometry x="165" y="400" width="100" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="d9-end" value="" style="shape=ellipse;fillColor=#000000;strokeColor=#000000;strokeWidth=4" vertex="1" parent="1_d9">
+          <mxGeometry x="192" y="500" width="45" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="d9-e1" value="" style="endArrow=classic;html=1;" edge="1" parent="1_d9" source="d9-start" target="d9-1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d9-e2" value="" style="endArrow=classic;html=1;" edge="1" parent="1_d9" source="d9-1" target="d9-2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d9-e3" value="" style="endArrow=classic;html=1;" edge="1" parent="1_d9" source="d9-2" target="d9-dec">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d9-e4" value="Yes" style="endArrow=classic;html=1;" edge="1" parent="1_d9" source="d9-dec" target="d9-3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d9-e5" value="No" style="endArrow=classic;html=1;" edge="1" parent="1_d9" source="d9-dec" target="d9-1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d9-e6" value="" style="endArrow=classic;html=1;" edge="1" parent="1_d9" source="d9-3" target="d9-end">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="d10" name="10. Component">
+    <mxGraphModel dx="1000" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0_d10"/>
+        <mxCell id="1_d10" parent="0_d10"/>
+        <mxCell id="d10-1" value="Auth Service" style="shape=component;align=left;spacingLeft=36" vertex="1" parent="1_d10">
+          <mxGeometry x="100" y="100" width="160" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="d10-2" value="Pricing Service" style="shape=component;align=left;spacingLeft=36" vertex="1" parent="1_d10">
+          <mxGeometry x="100" y="250" width="160" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="d10-3" value="Booking Controller" style="shape=component;align=left;spacingLeft=36" vertex="1" parent="1_d10">
+          <mxGeometry x="400" y="175" width="160" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="d10-e1" value="uses" style="dashed=1;endArrow=open;" edge="1" parent="1_d10" source="d10-3" target="d10-1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d10-e2" value="uses" style="dashed=1;endArrow=open;" edge="1" parent="1_d10" source="d10-3" target="d10-2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="d11" name="11. Deployment">
+    <mxGraphModel dx="1000" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0_d11"/>
+        <mxCell id="1_d11" parent="0_d11"/>
+        <mxCell id="d11-1" value="&lt;&lt;Node&gt;&gt;
+Client Machine" style="shape=cube;size=10;align=center;verticalAlign=top;spacingTop=10" vertex="1" parent="1_d11">
+          <mxGeometry x="50" y="100" width="220" height="150" as="geometry"/>
+        </mxCell>
+        <mxCell id="d11-b" value="Browser" style="shape=rect" vertex="1" parent="1_d11">
+          <mxGeometry x="90" y="160" width="140" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="d11-2" value="&lt;&lt;Node&gt;&gt;
+AWS Server" style="shape=cube;size=10;align=center;verticalAlign=top;spacingTop=10" vertex="1" parent="1_d11">
+          <mxGeometry x="350" y="100" width="220" height="150" as="geometry"/>
+        </mxCell>
+        <mxCell id="d11-n" value="Node.js App" style="shape=rect" vertex="1" parent="1_d11">
+          <mxGeometry x="390" y="160" width="140" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="d11-3" value="&lt;&lt;Node&gt;&gt;
+Database Cluster" style="shape=cube;size=10;align=center;verticalAlign=top;spacingTop=10" vertex="1" parent="1_d11">
+          <mxGeometry x="650" y="100" width="220" height="150" as="geometry"/>
+        </mxCell>
+        <mxCell id="d11-e1" value="HTTPS" style="endArrow=classic;" edge="1" parent="1_d11" source="d11-1" target="d11-2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d11-e2" value="Mongoose" style="endArrow=classic;" edge="1" parent="1_d11" source="d11-2" target="d11-3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="d12" name="12. ER">
+    <mxGraphModel dx="1000" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0_d12"/>
+        <mxCell id="1_d12" parent="0_d12"/>
+        <mxCell id="d12-u" value="USER" style="shape=ext;margin=3;double=1;" vertex="1" parent="1_d12">
+          <mxGeometry x="100" y="100" width="100" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="d12-b" value="BOOKING" style="shape=ext;margin=3;double=1;" vertex="1" parent="1_d12">
+          <mxGeometry x="350" y="100" width="100" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="d12-v" value="VEHICLE" style="shape=ext;margin=3;double=1;" vertex="1" parent="1_d12">
+          <mxGeometry x="350" y="250" width="100" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="d12-p" value="PAYMENT" style="shape=ext;margin=3;double=1;" vertex="1" parent="1_d12">
+          <mxGeometry x="600" y="100" width="100" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="d12-e1" value="1:N" style="endArrow=classic;" edge="1" parent="1_d12" source="d12-u" target="d12-b">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d12-e2" value="1:N" style="endArrow=classic;" edge="1" parent="1_d12" source="d12-v" target="d12-b">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d12-e3" value="1:1" style="endArrow=none;" edge="1" parent="1_d12" source="d12-b" target="d12-p">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
